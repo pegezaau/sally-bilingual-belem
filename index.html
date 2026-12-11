@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sally Bilingual | Projeto Bilíngue em Belém</title>
+<meta name="description" content="Sally Bilingual, Sally Projeto Bilíngue em Belém/PA. Curso de inglês com característica individualizada que valoriza a bagagem cultural de cada criança. Pré-matrículas abertas. WhatsApp (91) 98510-8652.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#1E8A78;--teal-esc:#12594C;--teal-claro:#E4F3EF;--ambar:#F2B705;--creme:#FBF7EF;--tinta:#17352F;--cinza:#5C6E68;--branco:#fff;--wpp:#1FA855}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--creme);color:var(--tinta);line-height:1.6}
+img{max-width:100%;display:block}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.12;letter-spacing:-.01em}
+.eyebrow{font-family:Archivo,sans-serif;font-weight:800;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.eyebrow .ponto{color:var(--ambar)}
+section{padding:72px 0}
+.sec-head{max-width:720px;margin-bottom:40px}
+.sec-head h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;margin:10px 0 12px}
+.sec-head p{color:var(--cinza);font-size:1.05rem}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:Archivo,sans-serif;font-weight:800;font-size:.98rem;padding:15px 26px;border-radius:999px;text-decoration:none;transition:transform .2s,box-shadow .2s;border:2px solid transparent}
+.btn:hover{transform:translateY(-2px)}
+.btn-wpp{background:var(--wpp);color:#fff;box-shadow:0 10px 24px rgba(31,168,85,.28)}
+.btn-teal{background:var(--teal);color:#fff;box-shadow:0 10px 24px rgba(30,138,120,.28)}
+.btn-claro{background:#fff;color:var(--teal-esc);border-color:#CDE6DF}
+.btn-ambar{background:var(--ambar);color:#3A2B00;box-shadow:0 10px 24px rgba(242,183,5,.35)}
+header{position:sticky;top:0;z-index:50;background:rgba(251,247,239,.94);backdrop-filter:blur(8px);border-bottom:1px solid #EAE3D3}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--tinta);min-width:0}
+.brand img{width:52px;height:52px;border-radius:14px;flex:none}
+.brand-txt{font-family:Archivo,sans-serif;line-height:1.1}
+.brand-txt strong{display:block;font-size:1.18rem;font-weight:900;color:var(--teal-esc)}
+.brand-txt span{display:block;font-size:.68rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--cinza)}
+nav{display:flex;align-items:center;gap:26px}
+nav .links{display:flex;gap:26px;align-items:center}
+nav a{color:var(--tinta);text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--teal)}
+nav .btn{padding:11px 20px;font-size:.9rem}
+.menu-btn{display:none;background:var(--teal);color:#fff;border:0;font-family:Archivo,sans-serif;font-weight:800;padding:11px 18px;border-radius:999px;cursor:pointer}
+.hero{padding:64px 0 76px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5.6vw,4rem);font-weight:900;margin:14px 0 18px}
+.hero h1 .teal{color:var(--teal)}
+.hero h1 .sub{display:block;font-size:.52em;font-weight:800;color:var(--cinza);margin-top:10px;letter-spacing:0}
+.hero .lead{font-size:1.13rem;color:var(--cinza);max-width:540px;margin-bottom:28px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+.provas{display:flex;flex-wrap:wrap;gap:12px}
+.prova{background:#fff;border:1px solid #EAE3D3;border-radius:14px;padding:12px 16px;font-size:.9rem;font-weight:600;display:flex;gap:9px;align-items:center}
+.prova b{color:var(--teal)}
+.hero-logo{position:relative;justify-self:center;width:min(430px,88vw)}
+.moldura{border-radius:999px 999px 28px 28px;overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px rgba(18,89,76,.22);outline:3px solid var(--ambar);outline-offset:10px;background:#fff}
+.moldura img{width:100%;aspect-ratio:1/1.08;object-fit:cover}
+.tag{display:inline-block;background:var(--ambar);color:#3A2B00;font-family:Archivo,sans-serif;font-weight:900;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:16px}
+.faixa{background:var(--teal-esc);color:#fff;padding:44px 0}
+.faixa .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.faixa h2{font-size:clamp(1.6rem,3.4vw,2.3rem);font-weight:900}
+.faixa h2 span{color:var(--ambar)}
+.faixa p{color:#CDE6DF;max-width:560px;margin-top:8px}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid #EAE3D3;border-radius:22px;padding:30px 28px}
+.card .n{font-family:Archivo,sans-serif;font-weight:900;font-size:.85rem;color:var(--ambar);letter-spacing:.14em}
+.card h3{font-size:1.25rem;font-weight:800;margin:12px 0 10px}
+.card p{color:var(--cinza)}
+.projeto{background:#fff;border-top:1px solid #EAE3D3;border-bottom:1px solid #EAE3D3}
+.projeto-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.painel{border-radius:26px;padding:38px 34px}
+.painel.teal{background:var(--teal-claro)}
+.painel.ambar{background:#FDF3D7}
+.painel .num{font-family:Archivo,sans-serif;font-weight:900;color:var(--teal);font-size:.85rem;letter-spacing:.14em}
+.painel.ambar .num{color:#9A7400}
+.painel h3{font-size:1.55rem;font-weight:900;margin:12px 0 12px}
+.painel p{color:var(--cinza);margin-bottom:22px}
+.painel a{font-family:Archivo,sans-serif;font-weight:800;color:var(--teal-esc);text-decoration:none}
+.painel a:hover{text-decoration:underline}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.passo{background:#fff;border:1px solid #EAE3D3;border-radius:22px;padding:30px 28px}
+.passo .n{width:44px;height:44px;border-radius:50%;background:var(--teal);color:#fff;font-family:Archivo,sans-serif;font-weight:900;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.passo h3{font-size:1.18rem;font-weight:800;margin-bottom:8px}
+.passo p{color:var(--cinza)}
+.sobre-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:52px;align-items:center}
+.sobre-logo{justify-self:center;width:min(400px,88vw)}
+.check{list-style:none;margin:22px 0 30px;display:grid;gap:12px}
+.check li{display:flex;gap:11px;align-items:flex-start;font-weight:600}
+.check li::before{content:"✓";color:#fff;background:var(--teal);width:24px;height:24px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:900;margin-top:2px}
+.dif{background:var(--teal-esc);color:#fff}
+.dif .eyebrow{color:var(--ambar)}
+.dif-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dif-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:22px;padding:30px 28px}
+.dif-card h3{font-size:1.2rem;font-weight:800;margin-bottom:10px}
+.dif-card p{color:#CDE6DF}
+.cta-final{text-align:center}
+.cta-final h2{font-size:clamp(1.9rem,4.4vw,3rem);font-weight:900;max-width:760px;margin:12px auto 16px}
+.cta-final p{color:var(--cinza);max-width:600px;margin:0 auto 30px;font-size:1.08rem}
+.contato{background:#fff;border-top:1px solid #EAE3D3}
+.contato-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:52px;align-items:start}
+.info{display:grid;gap:16px;margin-top:26px}
+.info-item{background:var(--creme);border:1px solid #EAE3D3;border-radius:16px;padding:18px 20px}
+.info-item b{display:block;font-family:Archivo,sans-serif;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:4px}
+.info-item a{color:var(--tinta);text-decoration:none;font-weight:700}
+form{background:var(--creme);border:1px solid #EAE3D3;border-radius:26px;padding:34px 32px}
+form h3{font-size:1.4rem;font-weight:900;margin-bottom:8px}
+form>p{color:var(--cinza);margin-bottom:24px}
+.campo{margin-bottom:16px}
+.campo label{display:block;font-weight:700;font-size:.92rem;margin-bottom:7px}
+.campo input,.campo select,.campo textarea{width:100%;font-family:Inter,sans-serif;font-size:1rem;padding:13px 15px;border:1.5px solid #DCD2BE;border-radius:13px;background:#fff;color:var(--tinta)}
+.campo input:focus,.campo select:focus,.campo textarea:focus{outline:2px solid var(--teal);border-color:var(--teal)}
+form .btn{width:100%;justify-content:center}
+.form-nota{font-size:.86rem;color:var(--cinza);text-align:center;margin-top:14px}
+footer{background:var(--teal-esc);color:#CDE6DF;padding:52px 0 34px}
+.foot{display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:space-between}
+.foot-brand{display:flex;align-items:center;gap:14px}
+.foot-brand img{width:64px;height:64px;border-radius:16px}
+.foot-brand strong{display:block;font-family:Archivo,sans-serif;color:#fff;font-size:1.25rem;font-weight:900}
+.foot-brand span{font-size:.85rem}
+footer a{color:#fff;font-weight:700;text-decoration:none}
+.assinatura{border-top:1px solid rgba(255,255,255,.16);margin-top:36px;padding-top:22px;font-size:.88rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.wpp-flutuante{position:fixed;right:20px;bottom:20px;z-index:60;background:var(--wpp);color:#fff;font-family:Archivo,sans-serif;font-weight:800;text-decoration:none;padding:14px 22px;border-radius:999px;box-shadow:0 14px 30px rgba(31,168,85,.4)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visivel{opacity:1;transform:none}
+.reveal-grupo>*{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal-grupo.visivel>*{opacity:1;transform:none}
+.reveal-grupo.visivel>*:nth-child(2){transition-delay:90ms}
+.reveal-grupo.visivel>*:nth-child(3){transition-delay:180ms}
+.reveal-grupo.visivel>*:nth-child(4){transition-delay:270ms}
+@media (prefers-reduced-motion:reduce){.reveal,.reveal-grupo>*{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:900px){
+nav .links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--creme);flex-direction:column;align-items:flex-start;padding:18px 22px 24px;gap:16px;border-bottom:1px solid #EAE3D3}
+nav .links.aberto{display:flex}
+.menu-btn{display:inline-block}
+nav .btn{display:none}
+.hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr}
+.cards3,.passos,.dif-grid,.projeto-grid{grid-template-columns:1fr}
+section{padding:54px 0}
+.hero{padding:44px 0 56px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap hd">
+<a class="brand" href="#inicio"><img src="logo-sally.svg" alt="Logo Sally Bilingual"><span class="brand-txt"><strong>Sally Bilingual</strong><span>Projeto Bilíngue</span></span></a>
+<nav>
+<div class="links" id="menuLinks">
+<a href="#projeto">O projeto</a>
+<a href="#como-funciona">Como funciona</a>
+<a href="#a-escola">A escola</a>
+<a href="#contato">Contato</a>
+</div>
+<a class="btn btn-wpp" href="https://wa.me/5591985108652?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Sally%20Bilingual%20e%20quero%20saber%20sobre%20a%20pr%C3%A9-matr%C3%ADcula." target="_blank" rel="noopener">Falar no WhatsApp</a>
+<button class="menu-btn" id="menuBtn" aria-label="Abrir menu">Menu</button>
+</nav>
+</div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<span class="tag">Pré-matrículas abertas</span>
+<p class="eyebrow">Projeto bilíngue <span class="ponto">•</span> Belém/PA</p>
+<h1>Inglês que respeita a história <span class="teal">de cada criança.</span><span class="sub">Na Sally Bilingual, o seu filho aprende uma nova língua sem deixar a própria cultura para trás.</span></h1>
+<p class="lead">Um curso de inglês com abordagem de projeto bilíngue e característica individualizada, que valoriza a bagagem cultural de cada criança e a cultura brasileira através da linguagem.</p>
+<div class="hero-ctas">
+<a class="btn btn-wpp" href="https://wa.me/5591985108652?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Sally%20Bilingual%20e%20quero%20saber%20sobre%20a%20pr%C3%A9-matr%C3%ADcula." target="_blank" rel="noopener">Conversar no WhatsApp</a>
+<a class="btn btn-claro" href="#contato">Fazer pré-matrícula</a>
+</div>
+<div class="provas">
+<span class="prova"><b>✓</b> Pré-matrículas abertas</span>
+<span class="prova"><b>✓</b> Atendimento individualizado</span>
+<span class="prova"><b>✓</b> Umarizal, Belém/PA</span>
+</div>
+</div>
+<div class="hero-logo"><div class="moldura"><img src="logo-sally.svg" alt="Sally Bilingual, Sally Projeto Bilíngue"></div></div>
+</div>
+</section>
+
+<div class="faixa">
+<div class="wrap">
+<div>
+<h2>Cambridge FCE 2027 <span>promocional até 15/12</span></h2>
+<p>Condição promocional por tempo limitado para o Cambridge FCE 2027. Chame no WhatsApp e garanta as informações completas para a sua família.</p>
+</div>
+<a class="btn btn-ambar" href="https://wa.me/5591985108652?text=Ol%C3%A1!%20Quero%20saber%20sobre%20o%20Cambridge%20FCE%202027%20promocional%20da%20Sally%20Bilingual." target="_blank" rel="noopener">Quero saber mais</a>
+</div>
+</div>
+
+<section>
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">Para a sua família</p>
+<h2>Você reconhece alguma dessas situações?</h2>
+<p>Aprender inglês na infância é uma decisão importante, e a forma de ensinar faz toda a diferença.</p>
+</div>
+<div class="cards3 reveal-grupo">
+<article class="card"><p class="n">01</p><h3>Medo de um ensino engessado</h3><p>Você quer que o seu filho aprenda de verdade, no ritmo dele, e não em um molde igual para todo mundo.</p></article>
+<article class="card"><p class="n">02</p><h3>Cultura brasileira valorizada</h3><p>Aprender outra língua não precisa apagar quem a criança é. A bagagem cultural dela faz parte do aprendizado.</p></article>
+<article class="card"><p class="n">03</p><h3>Um caminho com futuro</h3><p>Do primeiro contato com o inglês até certificações como o Cambridge FCE, com acompanhamento próximo da família.</p></article>
+</div>
+</div>
+</section>
+
+<section class="projeto" id="projeto">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">O projeto</p>
+<h2>Um projeto bilíngue, pensado criança a criança</h2>
+<p>Na Sally, o inglês nasce da linguagem viva, da cultura e da história de cada aluno.</p>
+</div>
+<div class="projeto-grid reveal-grupo">
+<article class="painel teal">
+<p class="num">01 · PROJETO BILÍNGUE</p>
+<h3>Inglês com característica individualizada</h3>
+<p>A abordagem de projeto bilíngue olha para cada criança de forma individual, respeitando o tempo, o jeito e a bagagem cultural que ela traz de casa.</p>
+<a href="https://wa.me/5591985108652?text=Ol%C3%A1!%20Quero%20entender%20como%20funciona%20o%20projeto%20bil%C3%ADngue%20da%20Sally." target="_blank" rel="noopener">Entender o projeto →</a>
+</article>
+<article class="painel ambar">
+<p class="num">02 · CULTURA E LINGUAGEM</p>
+<h3>A cultura brasileira através da linguagem</h3>
+<p>Aqui, aprender inglês também é valorizar a cultura brasileira. A criança amplia o mundo sem perder as próprias raízes.</p>
+<a href="https://wa.me/5591985108652?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20proposta%20da%20Sally%20Bilingual." target="_blank" rel="noopener">Conhecer a proposta →</a>
+</article>
+</div>
+</div>
+</section>
+
+<section id="como-funciona">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">Como funciona</p>
+<h2>Começar é simples</h2>
+<p>Você conversa com a escola, entende a proposta e faz a pré-matrícula sem burocracia.</p>
+</div>
+<div class="passos reveal-grupo">
+<article class="passo"><p class="n">1</p><h3>Chame no WhatsApp</h3><p>Conte a idade da criança e o que você procura. A equipe responde e tira as suas dúvidas.</p></article>
+<article class="passo"><p class="n">2</p><h3>Conheça o projeto</h3><p>Entenda como funciona a abordagem bilíngue individualizada e as condições da pré-matrícula.</p></article>
+<article class="passo"><p class="n">3</p><h3>Garanta a vaga</h3><p>Faça a pré-matrícula e acompanhe de perto os próximos passos da sua família na Sally.</p></article>
+</div>
+</div>
+</section>
+
+<section id="a-escola" style="padding-top:0">
+<div class="wrap sobre-grid">
+<div class="sobre-logo reveal"><div class="moldura"><img src="logo-sally.svg" alt="Logo Sally Bilingual"></div></div>
+<div class="reveal">
+<p class="eyebrow">A escola</p>
+<h2 style="font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;margin:10px 0 14px">Sally Projeto Bilíngue, no coração do Umarizal</h2>
+<p style="color:var(--cinza);font-size:1.05rem">A Sally Bilingual une inglês, cultura e cuidado individual em Belém. Cada criança é vista na sua singularidade, e cada família é acompanhada de perto.</p>
+<ul class="check">
+<li>Curso de inglês com abordagem de projeto bilíngue</li>
+<li>Característica individualizada, no ritmo de cada criança</li>
+<li>Bagagem cultural e cultura brasileira valorizadas</li>
+<li>Rua Antônio Barreto, 700, Umarizal, Belém/PA</li>
+<li>Pré-matrículas abertas e Cambridge FCE 2027 promocional até 15/12</li>
+</ul>
+<a class="btn btn-teal" href="https://wa.me/5591985108652?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20conhecer%20a%20Sally%20Bilingual." target="_blank" rel="noopener">Conhecer a Sally</a>
+</div>
+</div>
+</section>
+
+<section class="dif">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">Diferenciais</p>
+<h2>Por que as famílias escolhem a Sally</h2>
+</div>
+<div class="dif-grid reveal-grupo">
+<article class="dif-card"><h3>Olhar individual</h3><p>Cada criança aprendendo no próprio ritmo, com a sua história respeitada em cada etapa.</p></article>
+<article class="dif-card"><h3>Cultura viva</h3><p>A cultura brasileira presente através da linguagem, lado a lado com o inglês.</p></article>
+<article class="dif-card"><h3>Família por perto</h3><p>Atendimento direto no WhatsApp da escola, do primeiro contato à pré-matrícula.</p></article>
+</div>
+</div>
+</section>
+
+<section class="cta-final">
+<div class="wrap reveal">
+<p class="eyebrow">Pré-matrículas abertas</p>
+<h2>O inglês do seu filho pode começar com as raízes dele.</h2>
+<p>Chame a Sally no WhatsApp, tire as suas dúvidas e garanta a pré-matrícula enquanto há vagas.</p>
+<a class="btn btn-wpp" href="https://wa.me/5591985108652?text=Ol%C3%A1!%20Quero%20fazer%20a%20pr%C3%A9-matr%C3%ADcula%20na%20Sally%20Bilingual." target="_blank" rel="noopener">Fazer pré-matrícula</a>
+</div>
+</section>
+
+<section class="contato" id="contato">
+<div class="wrap contato-grid">
+<div class="reveal">
+<p class="eyebrow">Contato</p>
+<h2 style="font-size:clamp(1.8rem,4vw,2.6rem);font-weight:900;margin:10px 0 12px">Fale com a Sally Bilingual</h2>
+<p style="color:var(--cinza);font-size:1.05rem">Preencha a pré-matrícula ao lado ou chame direto no WhatsApp. A mensagem chega organizada para a equipe da escola.</p>
+<div class="info">
+<div class="info-item"><b>WhatsApp</b><a href="https://wa.me/5591985108652" target="_blank" rel="noopener">(91) 98510-8652</a></div>
+<div class="info-item"><b>Endereço</b>Rua Antônio Barreto, 700, Umarizal, Belém/PA, 66055-050</div>
+<div class="info-item"><b>Instagram</b><a href="https://www.instagram.com/sallybilingual" target="_blank" rel="noopener">@sallybilingual</a></div>
+</div>
+</div>
+<form id="formPreMatricula" class="reveal">
+<h3>Pré-matrícula e interesse</h3>
+<p>Conte um pouco da sua família e a gente continua a conversa no WhatsApp.</p>
+<div class="campo"><label for="nome">Seu nome (responsável)</label><input id="nome" name="nome" type="text" placeholder="Como podemos te chamar?" required></div>
+<div class="campo"><label for="crianca">Criança e idade (se quiser)</label><input id="crianca" name="crianca" type="text" placeholder="Ex.: Maria, 7 anos"></div>
+<div class="campo"><label for="interesse">Interesse</label>
+<select id="interesse" name="interesse">
+<option>Pré-matrícula no projeto bilíngue</option>
+<option>Cambridge FCE 2027 promocional</option>
+<option>Conhecer a escola e a proposta</option>
+<option>Outro assunto</option>
+</select></div>
+<div class="campo"><label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" rows="3" placeholder="Conte o que você procura para o seu filho"></textarea></div>
+<button class="btn btn-wpp" type="submit">Enviar pelo WhatsApp</button>
+<p class="form-nota">Ao enviar, o WhatsApp da escola abre com a sua mensagem pronta.</p>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div class="foot">
+<div class="foot-brand"><img src="logo-sally.svg" alt="Logo Sally Bilingual"><div><strong>Sally Bilingual</strong><span>Sally Projeto Bilíngue · Belém/PA</span></div></div>
+<div>
+<p>Rua Antônio Barreto, 700, Umarizal, Belém/PA</p>
+<p><a href="https://wa.me/5591985108652" target="_blank" rel="noopener">WhatsApp (91) 98510-8652</a> · <a href="https://www.instagram.com/sallybilingual" target="_blank" rel="noopener">@sallybilingual</a></p>
+</div>
+</div>
+<div class="assinatura"><span>Sally Bilingual, projeto bilíngue em Belém.</span><span>Site por Lume Sites</span></div>
+</div>
+</footer>
+
+<a class="wpp-flutuante" href="https://wa.me/5591985108652?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Sally%20Bilingual." target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+var menuBtn=document.getElementById('menuBtn'),menuLinks=document.getElementById('menuLinks');
+menuBtn.addEventListener('click',function(){menuLinks.classList.toggle('aberto')});
+menuLinks.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menuLinks.classList.remove('aberto')})});
+document.getElementById('formPreMatricula').addEventListener('submit',function(e){
+e.preventDefault();
+var nome=document.getElementById('nome').value.trim();
+var crianca=document.getElementById('crianca').value.trim();
+var interesse=document.getElementById('interesse').value;
+var mensagem=document.getElementById('mensagem').value.trim();
+var linhas=['Olá! Vim pelo site da Sally Bilingual.','Nome do responsável: '+nome];
+if(crianca)linhas.push('Criança e idade: '+crianca);
+linhas.push('Interesse: '+interesse);
+if(mensagem)linhas.push('Mensagem: '+mensagem);
+window.open('https://wa.me/5591985108652?text='+encodeURIComponent(linhas.join('\n')),'_blank');
+});
+(function(){
+var els=document.querySelectorAll('.reveal,.reveal-grupo');
+if(!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('visivel')});return}
+var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('visivel');io.unobserve(en.target)}})},{threshold:.12});
+els.forEach(function(el){io.observe(el)});
+setTimeout(function(){els.forEach(function(el){el.classList.add('visivel')})},3500);
+})();
+</script>
+</body>
+</html>
